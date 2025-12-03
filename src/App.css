@@ -1,0 +1,24 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fffef4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card{
+  background: rgb(255, 255, 251);
+  padding: 30px;
+  border-radius: 10px;
+  border-left: 5px solid;
+  box-shadow: 2px 2px 2px 1px rgba(0, 0, 0, 0.2);
+  flex: 1;
+  transition: transform 0.5s ease;
+  margin: 10px;
+}
+
+.card:hover {
+transform: translateY(-5px);
+box-shadow: 0 8px 25px Orgba(0,0,0, 0.4); 
+}
+
